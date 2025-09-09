@@ -69,17 +69,14 @@
   <li>Start real-time object detection via "Live Detection" page. Press <code>q</code> to stop webcam detection.</li>
 </ol>
 
-  <h2>📊 Usage</h2>
+  <h2>Usage</h2>
   <p>
     Upload an image or enable the webcam to detect objects. The system will 
     highlight detected objects with bounding boxes, labels, and timestamps. 
     Detection results are also saved in the database for later viewing.
   </p>
 
-  <h2>📸 Screenshots</h2>
-  <p>(Add screenshots or demo images of detection results here)</p>
-
-  <h2>🔮 Future Scope</h2>
+  <h2>Future Scope</h2>
   <ul>
     <li>Cloud deployment for scalability</li>
     <li>Support for multiple cameras</li>
