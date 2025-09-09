@@ -85,13 +85,4 @@
     <li>Support for multiple cameras</li>
     <li>Integration with advanced deep learning models</li>
   </ul>
-
-  <h2>🤝 Contributing</h2>
-  <p>
-    Contributions are welcome! Fork this repository, create a branch, 
-    commit your changes, and submit a pull request.
-  </p>
-
-  <h2>📜 License</h2>
-  <p>This project is licensed under the <strong>MIT License</strong>.</p>
 </div>
